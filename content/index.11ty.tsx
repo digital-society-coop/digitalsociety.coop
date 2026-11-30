@@ -35,42 +35,40 @@ export default function Home(): ReactNode {
       </Section>
       <Section color="light" anchor="services">
         <div>
-          <Heading>Our services</Heading>
+          <Heading>We are the technical leads you know you need.</Heading>
+          <Subheading>
+            We take the time to understand your domain through co-design and
+            research, so we deliver the right solution, at the right time, built
+            to last. Along the way, we keep your stakeholders confident and
+            delivery moving.
+          </Subheading>
           <Subheading>We can help you with:</Subheading>
         </div>
         <div className="flex flex-col sm:flex-row flex-wrap sm:justify-start gap-8 sm:gap-12">
           <Service
             title="Web applications"
-            description="We build high performance web services, whether they are APIs, platforms or full-stack applications."
+            description="Platforms, full-stack applications or APIs."
           />
           <Service
             title="Native applications"
-            description="Mobile applications, native desktop applications with a GUI or just a CLI, we built them all."
+            description="Mobile applications, native desktop applications with a GUI or a CLI."
           />
           <Service
             title="DevOps bootstrapping"
-            description="We'll help with your infrastructure, optimize your cloud spending, and transform how your team ships code."
+            description="Codified, automated and cost-optimised infrastructure and code deployment."
           />
         </div>
         <Subheading>We offer two delivery models:</Subheading>
         <div className="flex flex-col sm:flex-row flex-wrap sm:justify-start gap-8 sm:gap-12">
           <DeliveryWay
             title="End-to-end delivery partner"
-            description="We'll take responsibility for the full software life-cycle, from design through to the building and finally operating. Our sprint-based approach adapts to your timeline and evolves with your priorities."
+            description="We take responsibility for the full software life-cycle, from design through to the building and finally operating. Our sprint-based approach adapts to your timeline and evolves with your priorities."
           />
           <DeliveryWay
             title="Staff augmentation"
-            description="Best suited for for organisations that already have an engineering team that need to accelerate development with people who slot in to your ways of working and deliver from day one."
+            description="Best suited for organisations that already have an engineering team, but need acceleration. We slot in to your ways of working and deliver from day one."
           />
         </div>
-        <Subheading>
-          We are the technical leads you know you need. We take the effort to
-          understand the domain you operate in through a process of co-design
-          and research to ensure you ship exactly what you need, at the time you
-          need it and in a way that's suitable immediately and in the future.
-          You can rely on us to build confidence in your project with your
-          internal and external stakeholders and drive delivery forward.
-        </Subheading>
       </Section>
       <Section color="green" anchor="projects">
         <Heading>Featured Projects</Heading>
@@ -80,39 +78,35 @@ export default function Home(): ReactNode {
             title="Vouchsafe"
             description="Inclusive identity verification"
             className="bg-sumiInk1"
-            screenshots={(
+            screenshots={
               <Img
                 alt="Logo for Youth Work SkillsTrack"
                 src="/images/vouchsafe.png"
                 object="contain"
               />
-            )}
+            }
           />
           <Card
             href="/projects/skillstrack/"
             title="Youth Work SkillsTrack"
             description="Recording and demonstrating the impact of youth work"
             className="bg-white"
-            screenshots={(
+            screenshots={
               <Img
-                  alt="Logo for Youth Work SkillsTrack"
-                  src="/images/youthlink-logo.png"
+                alt="Logo for Youth Work SkillsTrack"
+                src="/images/youthlink-logo.png"
                 object="contain"
               />
-            )}
+            }
           />
           <Card
             href="/projects/tap/"
             title="tap"
             description="Unlocking the value of data"
             className="bg-sumiInk1"
-            screenshots={(
-              <Img
-                alt="Logo for tap"
-                src="/images/tap.svg"
-                object="contain"
-              />
-            )}
+            screenshots={
+              <Img alt="Logo for tap" src="/images/tap.svg" object="contain" />
+            }
           />
         </div>
         <a

@@ -16,7 +16,7 @@ export default function Home(): ReactNode {
       <Section background={<DotRotation side="right" />}>
         <div className="sm:w-[70%] pb-12">
           <h1 className="text-4xl sm:text-5xl my-14 text-oniViolet font-semibold">
-            We connect the dots on your complex software problems.
+            Connecting the dots on your complex software problems.
           </h1>
 
           <h2 className="text-2xl sm:text-3xl">
@@ -35,7 +35,7 @@ export default function Home(): ReactNode {
       </Section>
       <Section color="light" anchor="services">
         <div>
-          <Heading>We are the technical leads you know you need.</Heading>
+          <Heading>The technical leads you know you need.</Heading>
           <Subheading>
             We take the time to understand your domain through co-design and
             research, so we deliver the right solution, at the right time, built
